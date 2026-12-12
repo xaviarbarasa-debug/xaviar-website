@@ -1,0 +1,1 @@
+alert("Welcome to XAVIAR LUCKY's Net Worth Website!");
